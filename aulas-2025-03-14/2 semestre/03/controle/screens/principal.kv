@@ -1,0 +1,42 @@
+Screen:
+        BoxLayout:
+                orientation: 'vertical'
+                MDTopAppBar:
+                        title: 'Contrle do Diabetes'       
+                TelaLogin:
+                        
+<TelaLogin@FloatLayout>:
+        MDIconButton:
+                pos_hint:{'center_x' : .5, 'center_y': .7}
+                icon: 'pill-multiple'
+                icon_size: "64sp"
+
+        MDLabel:
+                pos_hint:{'center_y': .6}
+                halign: 'center'
+                text: 'Seja bem vindo'
+                text_color: [1, 1, 0, 1]
+                theme_text_color: "Custom"
+
+        MDTextField:
+                hint_text: 'Email'
+                icon_right: 'email'
+                pos_hint:{'center_x' : .5, 'center_y': .5}
+                size_hint_x: .9
+                text_color: [1, 0, 0, 1]
+                theme_text_color: "Custom"
+
+        MDTextField:
+                size_hint_x: .9
+                hint_text: 'Celular'
+                icon_right: 'whatsapp'
+                text_color: 0, 0, 1, 1
+                pos_hint:{'center_x' : .5, 'center_y': .4}
+                text_color: [0, 1, 0, 1]
+                theme_text_color: "Custom"
+
+        MDRaisedButton:
+                pos_hint:{'center_x' : .5, 'center_y': .3}
+                text: 'Login'
+                
+        

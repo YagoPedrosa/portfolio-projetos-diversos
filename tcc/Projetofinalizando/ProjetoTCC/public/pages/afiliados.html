@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Afiliados</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+    <link rel="stylesheet" href="/css/afiliados.css">
+    <link rel="stylesheet" href="/css/sidebar.css">
+    <link rel="stylesheet" href="/css/conteudo_pagina.css">
+    
+</head>
+
+<body>
+    <div class="sidebar">
+
+        <div class="logo"><img src="/img/Logotipo IDC 01.png" alt=""></div>
+        <a href="/index.html" class="active"><i class="fas fa-home"></i>Início</a>
+
+        <!--Botão para cadastro de Afiliado-->
+
+        <a href="javascript:void(0);" id="cadastroAfiliadoLink" class="nav-link">
+            <i class="fas fa-user-plus"></i>Cadastro de Afiliados
+        </a>
+        <div id="cadastroOptions" class="hidden submenu">
+            <a href="/pages/cadastro_afiliado.html">Novo Afiliado</a>
+        </div>
+
+        <!--Botão para Pagina de Afiliado-->
+
+        <a href="javascript:void(0);" id="afiliadoLink" class="nav-link"><i class="fas fa-id-card"></i>Página do Afiliado</a>
+        <div id="afiliadoOptions" class="hidden submenu">
+            <a href="/pages/afiliados.html">Afiliados</a>
+            <a href="#">Históico de Pagamento</a>
+        </div>
+
+        <!--Botão para Entrega de Documentos-->
+
+        <a href="javascript:void(0);" id="documentosLink" class="nav-link"><i class="fas fa-file-upload"></i>Entrega de Documentos</a>
+        <div id="documentosOptions" class="hidden submenu">
+            <a href="#">Documentos Entegues</a>
+            <a href="#">Entrega novo Documento</a>
+        </div>
+
+        <!--Botão para Gerar Pagamento-->
+
+        <a href="javascript:void(0);" id="pagamentosLink" class="nav-link"><i class="fas fa-money-bill"></i>Gerar Pagamento</a>
+        <div id="pagamentosOptions" class="hidden submenu">
+            <a href="#">Pagamentos Recentes</a>
+            <a href="#">Realizar Pagamento</a>
+        </div>
+
+        <!--Botão para Configurações-->
+
+        <a href="#" id="configuracoesLink"><i class="fas fa-cogs" class="nav-link"></i>Configurações</a>
+        <div id="configuracoesOptions" class="hidden submenu">
+            <a href="#">Perfil</a>
+            <a href="#">Segurança</a>
+        </div>
+
+        
+        <div class="sair">
+            <a href="/pages/login.html" id="toogleSair"><i class="fas fa-door-open"></i>Sair da conta</a>
+        </div>
+    </div>
+
+    <div class="main-content">
+        <div class="titulo_pagina">
+            <h1>Afiliados Cadastrados</h1>
+            <input type="text" id="searchBar" placeholder="Pesquisar afiliado..." onkeyup="filterAffiliates()">
+        </div>
+        <ul id="affiliatesList"></ul>
+    </div>
+
+    <script src="/js/afiliados.js"></script>
+    <script src="/js/scrpit.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-app-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-database-compat.js"></script>
+    <script>
+        // Sua configuração do Firebase
+        const firebaseConfig = {
+            apiKey: "AIzaSyDXcCnFMh2RemCmSSsgEy97J7oRoZDABSA",
+            authDomain: "bdidc-dcb37.firebaseapp.com",
+            databaseURL: "https://bdidc-dcb37-default-rtdb.firebaseio.com",
+            projectId: "bdidc-dcb37",
+            storageBucket: "bdidc-dcb37.appspot.com",
+            messagingSenderId: "555871535713",
+            appId: "1:555871535713:web:3e2d5f8548c1e80e3c6020"
+            };
+        
+        // Inicializar Firebase
+        firebase.initializeApp(firebaseConfig);
+    </script>
+
+
+</body>
+</html>

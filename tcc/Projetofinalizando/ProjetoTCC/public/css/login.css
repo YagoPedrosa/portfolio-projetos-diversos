@@ -1,0 +1,83 @@
+/* Configuração página de login */
+
+body{
+    background-color: rgb(51, 85, 129);
+    margin: 0;
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    
+    font-family: Arial, sans-serif;
+}
+
+.form_login{
+    width: 500px;
+    text-align: left;
+    padding: 40px;
+    background-color: rgba(226, 226, 226, 0.658);
+    border-radius: 10px;
+    border: 1px solid #ffffff96;
+}
+
+.titulo_img{
+    display: inline-flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 30px;
+}
+
+.titulo_img h1{
+    font-size: 20px;
+    font-weight: 700;
+    color: rgb(0, 58, 112);
+    margin-left: 20px;
+}
+
+.titulo_img img{
+    width: auto;
+    height: 30px;
+}
+
+
+.form_login label{
+    color: rgb(0, 58, 112);
+    display: block;
+    margin-top: 10px;
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+
+.email{
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    box-sizing: border-box;
+}
+
+.senha{
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    box-sizing: border-box;
+}
+
+.btn-entrar {
+    margin-top: 20px;
+    background-color: #007BFF;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    padding: 10px;
+    cursor: pointer;
+    font-size: 16px;
+    font-weight: 800;
+    width: 50%;
+}
+
+.btn-entrar:hover {
+    background-color: #b30062;
+}

@@ -1,0 +1,81 @@
+Screen:
+    BoxLayout:
+        orientation: "vertical"
+        spacing: 10
+        padding: 10
+        
+        FloatLayout:
+            MDCard:
+                id: 'card1'
+                elevation: 0
+                md_bg_color: 0, 0.5, 0.8
+                halign: 'center'
+                pos_hint: {'center_x': 0.5, 'center_y': 0.83}
+                size_hint_y: 0.32
+                
+                BoxLayout:
+                    orientation: 'vertical'
+                    
+                    MDIconButton:
+                        icon: 'pill-multiple'  # ícone correto do MDI
+                        icon_size: "64sp"
+                        theme_text_color: "Custom"  # Para usar a cor personalizada
+                        text_color: 1, 1, 1, 1  # Cor branca para o ícone
+                    MDLabel:
+                        text: 'Dados do Paciente'
+                        font_size: '14'
+                        halign: 'right'
+                        padding: 20
+                        text_color: [255/255, 255/255, 255/255, 1]
+                        theme_text_color: "Custom"
+                        font_style: 'H5'
+
+            MDCard:
+                id: 'card2'
+                elevation: 0
+                md_bg_color: 240/255, 124/255, 146/255, 0.8
+                halign: 'center'
+                pos_hint: {'center_x': 0.5, 'center_y': 0.5}
+                size_hint_y: 0.32
+                
+                BoxLayout:
+                    orientation: 'vertical'
+                    
+                    MDIconButton:
+                        icon: 'stethoscope'  # ícone correto do MDI
+                        icon_size: "64sp"
+                        theme_text_color: "Custom"  # Para usar a cor personalizada
+                        text_color: 1, 1, 1, 1  # Cor branca para o ícone
+                    MDLabel:
+                        text: 'Consultas'
+                        font_size: '14'
+                        halign: 'right'
+                        padding: 20
+                        text_color: [255/255, 255/255, 255/255, 1]
+                        theme_text_color: "Custom"
+                        font_style: 'H5'
+
+            MDCard:
+                id: 'card3'  # Corrigido para 'card3' (antes estava 'card2', duplicado)
+                elevation: 0
+                md_bg_color: 27/255, 207/255, 146/255, 0.8
+                halign: 'center'
+                pos_hint: {'center_x': 0.5, 'center_y': 0.17}
+                size_hint_y: 0.32
+                
+                BoxLayout:
+                    orientation: 'vertical'
+                    
+                    MDIconButton:
+                        icon: 'dna'  # ícone correto do MDI
+                        icon_size: "64sp"
+                        theme_text_color: "Custom"  # Para usar a cor personalizada
+                        text_color: 1, 1, 1, 1  # Cor branca para o ícone
+                    MDLabel:
+                        text: 'Exames'
+                        font_size: '14'
+                        halign: 'right'
+                        padding: 20
+                        text_color: [255/255, 255/255, 255/255, 1]
+                        theme_text_color: "Custom"
+                        font_style: 'H5'

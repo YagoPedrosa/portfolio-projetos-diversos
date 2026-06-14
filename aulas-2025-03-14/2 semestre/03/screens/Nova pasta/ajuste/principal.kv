@@ -1,0 +1,32 @@
+ScreenManager:
+    TelaPrincipal:
+    TelaControle:
+
+<TelaPrincipal>:
+    name: "principal"
+    FloatLayout:
+        MDTextField:
+            id: email
+            hint_text: "Digite seu email"
+            pos_hint: {"center_x": 0.5, "center_y": 0.6}
+            size_hint_x: 0.8
+
+        MDTextField:
+            id: senha
+            hint_text: "Digite sua senha"
+            password: True
+            pos_hint: {"center_x": 0.5, "center_y": 0.5}
+            size_hint_x: 0.8
+
+        MDRaisedButton:
+            text: "Entrar"
+            pos_hint: {"center_x": 0.5, "center_y": 0.4}
+            on_release: root.verificar_login()
+
+<TelaControle>:
+    name: "controle"
+    FloatLayout:
+        MDLabel:
+            text: "Bem-vindo à Tela de Controle!"
+            halign: "center"
+            pos_hint: {"center_x": 0.5, "center_y": 0.5}

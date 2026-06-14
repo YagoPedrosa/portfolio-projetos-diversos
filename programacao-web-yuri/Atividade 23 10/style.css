@@ -1,0 +1,308 @@
+.box-orange{
+    background-color: greenyellow;
+    width: 24%;
+    height: 400px;
+    margin-top: 20px;
+    position: static;
+    border-radius: 30px 0px 30px 0px;
+}
+.box-pink{
+    background-color: pink;
+    width: 24%;
+    height: 400px;
+    position: relative;
+    border-radius: 10px 0px 7px 10px;
+    top: -422px;
+    left: 25%;
+}
+.box-brown{
+    background-color: brown;
+    width: 24%;
+    height: 400px;
+    position: relative;
+    border-radius: 10px 0px 7px 10px;
+    top: -842px;
+    left: 50%;
+    color: white;
+}
+.box-yellow{
+    background-color: yellow;
+    width: 24%;
+    height: 400px;
+    position: relative;
+    border-radius: 10px 0px 7px 10px;
+    top: -1263px;
+    left: 75%;
+}
+
+.h1-index{
+    padding: 10px;
+    padding-top: 40px;
+    margin-bottom: -5px;
+}
+
+img{
+    padding-top: 30px;
+}
+
+.p-index{
+    text-align: justify;
+    margin: 30px;
+    padding: 20px;
+}
+
+/* Pagina de conteúdo */
+
+body{
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body header{
+    background-color: rgb(58, 58, 58);
+    display: flex;
+    justify-items: center;
+    justify-content: space-between;
+    align-items: center;
+    margin: 0;
+    padding: 10px 30px 10px 30px;
+    border-radius: 5px;
+    color: aliceblue;
+}
+
+.menu a{
+    margin: 20px;
+    text-decoration: none;
+    font-size: 20px;
+    color: aliceblue;
+    cursor: pointer;
+}
+
+.menu a:hover{
+    margin: 20px;
+    text-decoration: none;
+    font-size: 20px;
+    color: rgb(255, 208, 0);
+    font-weight: 600;
+}
+
+.sobre{
+    display: flex;
+    max-width: 100%;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.btn{
+    width: 100%;
+}
+
+/* Conteúdo Paginas */
+
+/* Conteudo Pagina Pitaya */
+
+.texto-sobre-pitaya{
+    font-size: 29px;
+    width: 1300px;
+    position: static;
+}
+
+.texto-sobre-pitaya p h1{
+    line-height: 40px;
+    margin: 30px;
+}
+
+.texto-sobre-pitaya h1{
+    background-color: pink;
+    padding: 30px;
+    font-size: 50px;
+    border-radius: 20px 0px 20px 0px;
+    font-weight: 900;
+    color: rgb(138, 7, 29);
+}
+
+.paragrafos-pitaya{
+    background-color: rgb(240, 240, 240);
+    padding: 30px;
+    font-size: 22px;
+    border-radius: 20px 0px 20px 0px;
+    text-align: justify;
+}
+
+.imagem-sobre img{
+    width: 500px;
+}
+
+.btn-pitaya{
+    font-weight: 900;
+    cursor: pointer;
+    font-size: 20px;
+    background-color: pink;
+    margin-top: 30px;
+    border: none;
+    border-radius: 5px;
+    width: 100%;
+    padding: 20px;
+    color: rgb(138, 7, 29);
+}
+
+.btn-pitaya:hover{
+    background-color: rgb(138, 7, 29);
+    color: aliceblue;
+}
+
+
+/* Conteudo Pagina Limão */
+
+.texto-sobre-limao{
+    font-size: 29px;
+    width: 1300px;
+    position: static;
+}
+
+.texto-sobre-limao p h1{
+    line-height: 40px;
+    margin: 30px;
+}
+
+.texto-sobre-limao h1{
+    background-color: green ;
+    padding: 30px;
+    font-size: 50px;
+    border-radius: 20px 0px 20px 0px;
+    font-weight: 900;
+    color: rgb(255, 255, 255);
+}
+
+.paragrafos-limao{
+    background-color: rgb(240, 240, 240);
+    padding: 30px;
+    font-size: 22px;
+    border-radius: 20px 0px 20px 0px;
+    text-align: justify;
+}
+
+.imagem-sobre img{
+    width: 500px;
+}
+
+.btn-limao{
+    font-weight: 900;
+    cursor: pointer;
+    font-size: 20px;
+    background-color: rgb(193, 255, 112);
+    margin-top: 30px;
+    border: none;
+    border-radius: 5px;
+    width: 100%;
+    padding: 20px;
+    color: green;
+}
+
+.btn-limao:hover{
+    background-color: green;
+    color: aliceblue;
+}
+
+/* Conteudo Pagina Figo */
+
+.texto-sobre-figo{
+    font-size: 29px;
+    width: 1300px;
+    position: static;
+}
+
+.texto-sobre-figo p h1{
+    line-height: 40px;
+    margin: 30px;
+}
+
+.texto-sobre-figo h1{
+    background-color: rgb(97, 119, 0);
+    padding: 30px;
+    font-size: 50px;
+    border-radius: 20px 0px 20px 0px;
+    font-weight: 900;
+    color: rgb(255, 255, 255);
+}
+
+.paragrafos-figo{
+    background-color: rgb(240, 240, 240);
+    padding: 30px;
+    font-size: 22px;
+    border-radius: 20px 0px 20px 0px;
+    text-align: justify;
+}
+
+.imagem-sobre img{
+    width: 500px;
+}
+
+.btn-figo{
+    font-weight: 900;
+    cursor: pointer;
+    font-size: 20px;
+    background-color: rgb(205, 226, 167);
+    margin-top: 30px;
+    border: none;
+    border-radius: 5px;
+    width: 100%;
+    padding: 20px;
+    color: rgb(97, 119, 0);
+}
+
+.btn-figo:hover{
+    background-color: rgb(97, 119, 0);
+    color: aliceblue;
+}
+
+/* Conteudo Pagina Maracujá */
+
+.texto-sobre-maracuja{
+    font-size: 29px;
+    width: 1300px;
+    position: static;
+}
+
+.texto-sobre-maracuja p h1{
+    line-height: 40px;
+    margin: 30px;
+}
+
+.texto-sobre-maracuja h1{
+    background-color: rgb(255, 208, 0);
+    padding: 30px;
+    font-size: 50px;
+    border-radius: 20px 0px 20px 0px;
+    font-weight: 900;
+    color: rgb(114, 51, 0);
+}
+
+.paragrafos-maracuja{
+    background-color: rgb(240, 240, 240);
+    padding: 30px;
+    font-size: 22px;
+    border-radius: 20px 0px 20px 0px;
+    text-align: justify;
+}
+
+.imagem-sobre img{
+    width: 500px;
+}
+
+.btn-maracuja{
+    font-weight: 900;
+    cursor: pointer;
+    font-size: 20px;
+    background-color: rgb(255, 208, 0);
+    margin-top: 30px;
+    border: none;
+    border-radius: 5px;
+    width: 100%;
+    padding: 20px;
+    color: rgb(114, 51, 0);
+}
+
+.btn-maracuja:hover{
+    background-color:rgb(114, 51, 0);
+    color: aliceblue;
+}

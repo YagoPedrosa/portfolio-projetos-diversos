@@ -1,0 +1,13 @@
+Tags para fomratação de Texto
+
+	<b></b> - Negrito
+	<strong></strong> - Negrito Enfâse
+	<i></i> - Italico
+	<u></u> Sublinhado
+	<hr> - Linha de divisão
+	<br> Pular uma linha (quebra de linha)
+	<small></small> texto pequeno
+	<del></del> Ricado (detletado)
+	<sup></sup> Superior (ex: número exponecial)
+	<sub></sub> Inferior
+	<mark></mark> Marcação (destaca o texto)

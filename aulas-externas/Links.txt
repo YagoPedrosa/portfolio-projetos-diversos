@@ -1,0 +1,13 @@
+Links
+
+    <!-- LINK ABSOLUTO (me leva para uma página da web)-->
+    <a href="https://pedrosadesign.com.br" target="_blank">Ir para o site</a><br>
+    <hr>
+
+
+    <!-- LINK RELATIVO (me leva para um aquivo dentro do meu código) -->
+    <a href="sobre.html">Sobre nós</a><br><br>
+
+    <a href="equipe/yago.html">Yago</a> (caso esteja dentro de uma pasta.)
+
+<a href="../equipe/yago.html">Yago</a> (Caso queira voltar é necessari colocar '../'.)

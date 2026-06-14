@@ -1,0 +1,168 @@
+ScreenManager:
+    TelaPrincipal:
+    TelaControle:
+
+<TelaPrincipal>:
+    name: "principal"
+    MDTopAppBar:
+        title: 'Controle do Diabetes'
+        pos_hint: {'center_x': .5, 'center_y': .95}
+
+    MDIconButton:
+        pos_hint: {'center_x': .5, 'center_y': .7}
+        icon: 'pill-multiple'
+        icon_size: "64sp"
+
+    MDLabel:
+        pos_hint: {'center_y': .6}
+        halign: 'center'
+        text: 'Seja bem-vindo'
+        text_color: [0/255, 0/255, 0/255, 1]
+        theme_text_color: "Custom"
+
+    MDTextField:
+        id: email
+        hint_text: 'Email'
+        icon_right: 'email'
+        pos_hint: {'center_x': .5, 'center_y': .5}
+        size_hint_x: .9
+        text_color: [1, 0, 0, 1]
+        theme_text_color: "Custom"
+
+    MDTextField:
+        id: senha
+        size_hint_x: .9
+        hint_text: 'senha'
+        icon_right: 'eye'
+        text_color: [0/255, 0/255, 0/255, 1]
+        pos_hint: {'center_x': .5, 'center_y': .4}
+        theme_text_color: "Custom"
+
+    MDLabel:
+        id: mensagem
+        text: ''
+        halign: 'center'
+        pos_hint: {'center_x': .5, 'center_y': .2}
+        theme_text_color: "Custom"
+        text_color: [1, 0, 0, 1]  # Cor vermelha para erro
+
+    MDRaisedButton:
+        pos_hint: {'center_x': .5, 'center_y': .3}
+        text: 'Login'
+        on_press: root.verificar_login()
+
+<TelaControle>:
+    name: "controle"
+
+    BoxLayout:
+        orientation: "vertical"
+
+        BoxLayout:
+            orientation: "vertical"
+            spacing: 10
+            padding: 10
+        
+
+            MDCard:
+                id: 'card1'
+                elevation: 0
+                md_bg_color: 0, 0.5, 0.8
+                halign: 'center'
+                pos_hint: {'center_x': 0.5, 'center_y': 0.85}
+                size_hint_y: 0.25
+
+                BoxLayout:
+                    orientation: 'vertical'
+
+                    MDIconButton:
+                        icon: 'pill-multiple'
+                        icon_size: "64sp"
+                        theme_text_color: "Custom"
+                        text_color: 1, 1, 1, 1
+                    MDLabel:
+                        text: 'Dados do Paciente'
+                        font_size: '14'
+                        halign: 'right'
+                        padding: 20
+                        text_color: [255/255, 255/255, 255/255, 1]
+                        theme_text_color: "Custom"
+                        font_style: 'H5'
+
+            MDCard:
+                id: 'card2'
+                elevation: 0
+                md_bg_color: 240/255, 124/255, 146/255, 0.8
+                halign: 'center'
+                pos_hint: {'center_x': 0.5, 'center_y': 0.5}
+                size_hint_y: 0.25
+
+                BoxLayout:
+                    orientation: 'vertical'
+
+                    MDIconButton:
+                        icon: 'stethoscope'
+                        icon_size: "64sp"
+                        theme_text_color: "Custom"
+                        text_color: 1, 1, 1, 1
+                    MDLabel:
+                        text: 'Consultas'
+                        font_size: '14'
+                        halign: 'right'
+                        padding: 20
+                        text_color: [255/255, 255/255, 255/255, 1]
+                        theme_text_color: "Custom"
+                        font_style: 'H5'
+
+            MDCard:
+                id: 'card3'
+                elevation: 0
+                md_bg_color: 27/255, 207/255, 146/255, 0.8
+                halign: 'center'
+                pos_hint: {'center_x': 0.5, 'center_y': 0.17}
+                size_hint_y: 0.25
+
+                BoxLayout:
+                    orientation: 'vertical'
+
+                    MDIconButton:
+                        icon: 'dna'
+                        icon_size: "64sp"
+                        theme_text_color: "Custom"
+                        text_color: 1, 1, 1, 1
+                    MDLabel:
+                        text: 'Exames'
+                        font_size: '14'
+                        halign: 'right'
+                        padding: 20
+                        text_color: [255/255, 255/255, 255/255, 1]
+                        theme_text_color: "Custom"
+                        font_style: 'H5'
+
+            MDCard:
+                id: 'card4'
+                elevation: 0
+                md_bg_color: 27/255, 207/255, 200/255, 0.8
+                halign: 'center'
+                pos_hint: {'center_x': 0.5, 'center_y': 0.17}
+                size_hint_y: 0.25
+
+                BoxLayout:
+                    orientation: 'vertical'
+
+                    MDIconButton:
+                        icon: 'dna'
+                        icon_size: "64sp"
+                        theme_text_color: "Custom"
+                        text_color: 1, 1, 1, 1
+                    MDLabel:
+                        text: 'Exames'
+                        font_size: '14'
+                        halign: 'right'
+                        padding: 20
+                        text_color: [255/255, 255/255, 255/255, 1]
+                        theme_text_color: "Custom"
+                        font_style: 'H5'
+                        
+        MDTopAppBar:
+            title: 'Menu'
+            left_action_items: [["menu", lambda x: app.callback()]]

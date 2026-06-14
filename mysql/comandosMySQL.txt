@@ -1,0 +1,107 @@
+#cria o banco de dados#
+create database cadastro;
+
+#seleciona o banco de dados#
+use cadastro;
+
+#cria a tabela e as colunas, define o primary key e define utf8 padrao#
+create table if not exists pessoas(
+id int auto_increment,
+nome varchar(30),
+profissao varchar(20),
+nascimento date,
+sexo enum('M','F'),
+peso decimal(5,2),
+altura decimal(3,2),
+nacionalidade varchar(20) default'Brasil',
+primary key (id)
+) default charset=utf8;
+
+#visualiza as informações das colunas da tabela#
+desc pessoas;
+
+#visualiza os dados inseridos nas colunas#
+select * from pessoas;
+
+#adiciona dados as colunas da tabela#
+insert into pessoas (id, nome, profissao, nascimento, sexo, peso, altura, nacionalidade)
+values(default, 'Yago', 'Design', '2000-12-30', 'M', '82.9', '1.72', default);
+
+#add uma coluna a tabela#
+alter table pessoas
+add codigo int first;
+
+#exclui uma coluna da tabela#
+alter table pessoas
+drop codigo;
+
+#altera o nome da tabela#
+alter table pessoas
+change column pro prof varchar(20);
+
+#altera os valores da tabela#
+alter table pessoas
+modify column profissao varchar(20) not null default '';
+
+
+
+------------------------------------------------------------
+
+
+
+select * from cursos;
+
+insert into cursos value
+(default, 'Designer', 'Cruso de design de marcas', '40', '37', '2010'),
+(default, 'Mecanico', 'Cruso de mecanico', '40', '39', '2004'),
+(default, 'Html', 'Cruso de html', '40', '27', '2000'),
+(default, 'CSS', 'Cruso de css', '40', '67', '2014');
+
+insert into cursos values
+(default, 'Eletronico', 'Cruso de eltronico', '40', '37', '2010'),
+(default, 'Maquiagem', 'Cruso de maquiagem', '40', '39', '2004'),
+(default, 'Java', 'Cruso de Java', '40', '27', '2000'),
+(default, 'MySQL', 'Cruso de MySQL', '40', '67', '2014');
+
+desc cursos;
+
+#altera os valores da tabela#
+alter table cursos
+modify column idCursos int auto_increment;
+
+select * from cursos;
+
+#altera o dado da coluna selecionada#
+update cursos
+set nome = 'Eletrônica'
+where idCursos = '5';
+
+#altera os dados de colunas selecionadas#
+update cursos
+set nome = 'Mecânico', ano = '2024'
+where idCursos = '2';
+
+#altera os dados de colunas selecionadas e define o limete para 1 registro#
+update cursos
+set nome = 'Mecânico', ano = '2026', carga = '80'
+where idCursos = '2'
+limit 1;
+
+select * from cursos;
+
+#altera os dados de colunas selecionadas e define sem limites de registro#
+update cursos
+set ano = '2024', carga = '50'
+where ano = '2010';
+
+#apaga uma linha especifica com base no id#
+delete from cursos
+where idCursos = 8;
+
+#apaga uma linha especifica com base no id#
+delete from cursos
+where carga = '27';
+
+#remover todas as linhas da tabela#
+truncate cursos;
+

@@ -1,0 +1,98 @@
+﻿14/08/2023 ferramentas de trabalho
+=====================================
+
+			Criação das Screens e Layout kivy e KivyMD
+	------------------------------------------------------------
+
+==========================================
+Passo 1 — instalação do Builder e cython
+
+py -m pip install -m requirements.txt --timeout=120
+-------------------------------------------
+no console do windows digite:
+	pip install kivy kivymd
+	pip install builder cython
+
+===========================================	
+Passo 2 — alinhar os componentes 'MDTopAppBar'
+-------------------------------------------	
+dasafio:
+add MDTopAppBar: no app, configara-la
+na parte superior da screen e modelar
+de acordo com a configuração do link
+
+===========================================
+Passo 3 — Modelar a MDTopAppBar no KV
+-------------------------------------------
+dento do KV criar add um Boxlayout:
+
+	    BoxLayout:
+
+===========================================
+Passo 4 — Add o 'MDTopAppBar:'
+-------------------------------------------
+	BoxLayout:
+	    MDTopAppBar:
+		  
+================================================
+Passo 5 — chamar o FloatLayout para o BoxLayout 
+------------------------------------------------
+	-colocar um none no floatlayout
+	utilizando o caracter @ e sinal < e >
+
+		<TelaLogin@FloatLayout>
+	
+
+================================================
+Passo 6 — Icrementar BoxLayout com FloatLayout
+------------------------------------------------
+	BoxLayout:
+	    MDTopAppBar:
+	    TelaLogin:
+
+================================================
+Passo 7 — Organizando o BoxLayout
+------------------------------------------------
+	BoxLayout:
+	   orientation: ''
+	    MDTopAppBar:
+	    TelaLogin:
+
+===============================================
+Passo 8 — add um Title na MDTopAppBar
+-----------------------------------------------
+	BoxLayout:
+	   orientation: ''
+	    MDTopAppBar:
+	        Ttitle: 'home'
+	    TelaLogin:
+
+===========================================
+Passo 9 — 
+-------------------------------------------
+
+
+=============================	
+obs:     documentação
+=============================
+https://kivymd.readthedocs.io/en/1.1.1/themes/material-app/
+-------------------------------------------------------------
+widgets de layout:
+============================
+posiciona os objetos na tela
+tipos de layout:
+
+Box layout organizo na vertical ou horizontaj
+Grid Layout organizo linhas e colunas 'grid'
+Float Layout organizo na posição desejada
+Anchor Layout organizo por referencia ' centro e topo'
+
+-------------------------------------------------------------
+widgets de interface:
+============================
+tem como função interagir com usuario
+
+
+
+
+						abraço ! 

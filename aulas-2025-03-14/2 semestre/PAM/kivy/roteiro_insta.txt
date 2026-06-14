@@ -1,0 +1,61 @@
+﻿17/09/2022 ferramentas de trabalho
+=====================================
+
+			Configuração python kivy e vscode
+	-------------------------------------------------------------------
+
+Passo 1 — instalar o python
+--------------------------------------
+terminal do windows ou VScode e digitar:
+
+py -m pip install --upgrade pip wheel setuptools 
+
+	
+Passo 2 — instalar o kivy 
+---------------------------------------	
+py -m pip install docutils pygments pypiwin32 kivy_deps.sdl2==0.6.* kivy_deps.sdl2==0.6.*
+
+py -m pip install kivy_deps.gstreamer==0.3.*
+
+py -m pip install kivy_deps.angle==0.3.*
+
+py -m pip install Kivy 
+
+
+Passo 3 — instalar kivyMD
+----------------------------------------
+py -m pip install Kivymd 
+
+
+Passo 4 — testar o kivy
+----------------------------------------
+criar o arquivo chamado 'main.py'
+e digitar os codigoa abaixo:
+
+from kivymd.app import MDApp
+
+class Principal(MDApp):
+      pass
+
+Principal().run()
+
+	
+Passo 5 — testar o kivy
+----------------------------------------
+criar o arquivo chamado 'Principal.kv'
+e digitar os codigoa abaixo:
+
+<principal@FloatLayout>:
+
+         
+principal:
+
+
+=============================	
+obs:     documentação
+=============================
+https://kivymd.readthedocs.io/en/1.1.1/themes/material-app/
+
+
+
+						abraço ! 

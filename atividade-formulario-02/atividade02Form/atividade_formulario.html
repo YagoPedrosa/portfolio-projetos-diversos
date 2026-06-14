@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Formulário</h1>
+    <form>
+        <fieldset>
+            <legend>Dados Pessoais</legend>
+            <label for="nome">Nome:</label>
+            <input type="text" id="nome" name="nome">
+            <br>
+            <br>
+            <label for="endereço">Endereço:</label>
+            <input type="text" id="endereco" name="endereco">
+            <br>
+            <br>
+            <label for="cidade">Cidade:</label>
+            <input type="text" id="cidade" name="cidade">
+            <br>
+            <br>
+            <label for="estado">Estado</label>
+            <select name="estado" id="estado">
+                <option value="select" selected>Selecione um estado</option>
+                <option value="AC">Acre</option>
+                <option value="AL">Alagoas</option>
+                <option value="AP">Amapá</option>
+                <option value="AM">Amazonas</option>
+                <option value="BA">Bahia</option>
+                <option value="CE">Ceará</option>
+                <option value="DF">Distrito Federal</option>
+                <option value="ES">Espirito Santo</option>
+                <option value="MA">Maranhão</option>
+                <option value="MT">Mato Grosso</option>
+                <option value="MS">Mato Grosso do Sul</option>
+                <option value="MG">Minas Gerais</option>
+                <option value="PA">Pará</option>
+                <option value="PB">Paraíba</option>
+                <option value="PR">Paraná</option>
+                <option value="PE">Pernambuco</option>
+                <option value="PI">Piauí</option>
+                <option value="RJ">Rio de Janeiro</option>
+                <option value="RN">Rio Grande do Norte</option>
+                <option value="RS">Rio Grande do Sul</option>
+                <option value="RO">Rondônia</option>
+                <option value="RR">Roraima</option>
+                <option value="SC">Santa Catarina</option>
+                <option value="SP">São Paulo</option>
+                <option value="SE">Sergipe</option>
+                <option value="TO">Tocantins</option>
+            </select>
+        </fieldset>
+    </form>
+    <br>
+    <br>
+    <form>
+        <fieldset>
+            <Legend>Dados Profissionais</Legend>
+            <label for="dados">Natureza do Cargo</label> <br>
+            <input type="radio"  name="gerencia" value="geren"> Gerência
+            <input type="radio" name="financeiro" value="finan"> Financeiro
+            <input type="radio" name="recepcao" value="recep"> Recepção
+            <input type="radio" name="administracao" value="adminis"> Administração
+            <input type="radio" name="juridico" value="juridic"> Jurídico
+            <br>
+            <br>
+            <label for="area">Área de Interesse</label> <br>
+            <input type="checkbox" name="computacao" value="comput"> Computação
+            <input type="checkbox" name="biologia" value="bio"> Biologia
+            <input type="checkbox" name="meioambiente" value="ambiente"> Meio Ambiente
+            <input type="checkbox" name="engenharia" value="engen"> Engenharia
+            <input type="checkbox" name="historia" value="historia"> História
+
+            <br>
+            <br>
+
+            <label for="curriculo">Mini-Curriculo: </label> <br>
+            <textarea name="curriculo" style="width: 400px; height: 100px;" ></textarea>
+        </fieldset>
+    </form>
+    <br>
+    <input type="submit" value="Enviar">
+    <input type="submit" value="Limpar">
+</body>
+</html>

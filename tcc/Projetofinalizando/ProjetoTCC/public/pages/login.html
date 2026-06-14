@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login</title>
+    <link rel="stylesheet" href="/css/login.css">
+</head>
+<body class="login">
+    <div class="form_login">
+        <div class="titulo_img">
+            <img src="/img/Logotipo IDC 01.png" alt="" width="20%">
+            <h1>Acessar o painel</h1>
+        </div>
+        
+        <form id="loginForm"> <!-- Corrigido o atributo action -->
+            <div>
+                <label for="email">E-mail</label> <!-- Removido o ID duplicado do label -->
+                <input type="email" class="email" name="email" id="email" required>
+            </div>
+
+            <div>
+                <label for="password">Senha</label> <!-- Corrigido o ID da senha -->
+                <input type="password" class="senha" name="senha" id="password" maxlength="8" required>
+            </div>
+
+            <div>
+                <button type="submit" class="btn-entrar">Acessar Painel</button>
+            </div>
+        </form>
+    </div>
+
+    <script src="/js/login.js"></script>
+</body>
+</html>

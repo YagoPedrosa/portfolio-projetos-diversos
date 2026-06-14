@@ -1,0 +1,8 @@
+Elementos de Enfâse
+
+	<abbr title="Aqui colocamos o nome completo">Aqui abreviado</abbr>
+	<address></address> - Aqui colocamos o endereço
+	<cite></cite> - Auqi seria um referencia a uma obra literaria ou pessoa
+	<q></q> - Define uma citação curta
+	<blockquote></blockquote> - Citação curta para ar destaque ao texto, fazendo uma quebra de linha.
+	<bdo dir="rtl"></bdo> - escreva o texto invertido

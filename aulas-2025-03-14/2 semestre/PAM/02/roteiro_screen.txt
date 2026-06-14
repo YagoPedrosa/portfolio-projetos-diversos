@@ -1,0 +1,118 @@
+09/08/2023 ferramentas de trabalho
+=====================================
+
+			Criação das Screens e Layout kivy e KivyMD
+	------------------------------------------------------------
+
+==========================================
+Passo 1 — instalação do Builder e cython 
+-------------------------------------------
+no console do windows digite:
+	py -m pip install builder cython
+
+===========================================	
+Passo 2 — Criar a Screen Principal
+-------------------------------------------	
+abrir o editor pythoh e digitar:
+
+	from kivymd.app import MDApp
+
+		class Principal(MDApp):
+        		def build(self):
+
+                	return 
+
+		Principal().run()	
+
+===========================================
+Passo 3 — criar os parâmetros .KV 
+-------------------------------------------
+voltar ao passo 2 e importar o builder digitando:
+
+	from kivy.lang import Builder
+
+criar oos parametros kv digitando:
+
+	KV = '''
+	FloatLayout:
+	   editar partir do passo 5 !!!
+   
+	'''
+dO 3 VAI PRO 5 E VOLTA PRO 4
+===========================================
+Passo 4 — executar o KV na ClassPrincipal
+-------------------------------------------
+após criarmos os parâmetros, executamos 
+pelo comando return na classPrincipal:
+
+	return Builder.load_string(KV)
+
+================================================
+Passo 5 — alinhar os componentes 'MDLabel'
+------------------------------------------------
+criar uma label de boas vindas
+
+	MDLabel:
+                pos_hint:{'center_y': .7}
+ 		halign: 'center'
+                text: 'Seja bem vindo'
+
+================================================
+Passo 6 — alinhar os componentes 'MDIconButton'
+------------------------------------------------
+add um icone na aplicação
+
+	 MDIconButton:
+                pos_hint:{'center_x' : .5, 'center_y': .8}
+                icon: 'android'
+                icon_size: "64sp"
+
+================================================
+Passo 7 — alinhar os componentes 'MDTextFild'
+------------------------------------------------
+add caixas de texto para aplicação
+
+	MDTextFild:
+		size_hint_x: .9
+		hint_text: 'Email'
+		pos_hint:{'center_x' : .5, 'center_y': .5}
+
+===============================================
+Passo 8 — alinhar os componentes 'MDRaisedButton'
+-----------------------------------------------
+add botão na aplicação
+
+	MDRaisedButton:
+		text: 'Login'
+
+===========================================
+Passo 9 — alinhar os componentes 'MDToolbar'
+-------------------------------------------
+dasafio:
+add MDToolbar no app e configurar conforme
+documentação no link
+
+
+=============================	
+obs:     documentação
+=============================
+https://kivymd.readthedocs.io/en/1.1.1/themes/material-app/
+-------------------------------------------------------------
+widgets de layout:
+============================
+posiciona os objetos na tela
+
+tipos de layout:
+Box layout organizo na vertical ou horizontaj
+Grid Layout organizo linhas e colunas 'grid'
+Float Layout organizo na posição desejada
+Anchor Layout organizo por referencia ' centro e topo'
+
+-------------------------------------------------------------
+widgets de interface:
+============================
+tem como função interagir com usuario
+
+
+
+						abraço ! 

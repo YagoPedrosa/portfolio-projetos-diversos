@@ -1,0 +1,178 @@
+*{
+    margin: 0;
+    padding: 0;
+    font-family:system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+
+header{
+    display: flex;
+    justify-content: center;
+    height: 120px;
+    background-color: #022873;
+}
+
+footer{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 120px;
+    background-color: #022873;
+    height: 20vh;
+}
+
+.container{
+    display: flex;
+    justify-content: space-between;
+}
+
+.logo, img{
+    display: flex;
+    align-items: center;
+    width: 45%;
+}
+
+.menu{
+    display: flex;
+    align-items: center;
+}
+
+.menu nav ul, nav li{
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.menu nav ul{
+    display: flex;
+}
+
+.menu nav a{
+    display: block;
+    padding: 15px;
+    text-decoration: none;
+    text-transform: uppercase;
+    color: #ffffff;
+    font-weight: 500;
+}
+
+.menu nav .active a, .menu nav a:hover{
+    color: #83B200;
+}
+
+#banner {
+    display: flex;
+    background-color: #022873;
+    height: 60vh;
+    overflow: hidden;
+}
+
+.slideshow {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    height: 100%;
+    background-image: url('../img/banner-somaq-2.jpeg'); 
+    background-position: center;
+    background-size: cover;
+}
+
+.calltoaction{
+    text-align: center;
+    z-index: 1;
+}
+
+.calltoaction h1{
+    font-size: 2.5rem;
+    font-weight: 900;
+    color: #022873;
+}
+
+.calltoaction p{
+    font-size: 1.5rem;
+    font-weight: 400;
+    color: #ffffff;
+}
+
+.btn-sobre{
+    margin-top: 20px;
+    padding: 10px 25px 10px 25px;
+    border: none;
+    border-radius: 5px;
+    background-color: #83B200;
+    font-size: 15px;
+    font-weight: 500;
+    color: white;
+}
+
+#servicos{
+    display: flex;
+    align-items: start;
+    justify-content: center;
+    height: 40vh;
+    padding-top: 80px;
+    padding-bottom: 80px;
+}
+
+.tp-servicos li{
+    display: flex;
+    cursor: cell;
+    flex-direction: row;
+    justify-content: center;
+    margin: 10px;
+    width: 40%;
+    background-color: #83B200;
+    border-radius: 5px;
+    color: #ffffff;
+    font-weight: 500;
+    padding: 10px 20px 10px 20px;
+}
+
+.tp-servicos li:hover{
+    background-color: #022873;
+}
+
+.tp-servicos ul{
+    display: flex;
+    flex-wrap: wrap;
+    flex: 1;
+    justify-content: center;
+}
+
+.container h3{
+    text-align: center;
+    margin-bottom: 20px;
+    font-size: 2.0rem;
+    color: #022873;
+    font-weight: 900;
+}
+
+.menu-footer{
+    display: block;
+    align-items: center;
+}
+
+.menu-footer nav ul, nav li{
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.menu-footer nav a{
+    text-decoration: none;
+    color: #ffffff;
+    font-weight: 500;
+}
+
+.menu-footer nav ul{
+    margin-top: 10px;
+}
+
+.menu-footer nav p{
+    font-weight: 800;
+    color: #ffffff;
+}
+
+.menu-footer nav .active a, .menu-footer nav a:hover{
+    color: #83B200;
+}

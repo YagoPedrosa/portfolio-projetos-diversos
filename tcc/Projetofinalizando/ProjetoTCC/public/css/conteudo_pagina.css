@@ -1,0 +1,39 @@
+/* Configuração de informações das páginas */
+
+.main-content {
+    max-width: 1600px;
+    flex-grow: 1;
+    padding: 20px;
+}
+
+.titulo_pagina{
+    color: #eeeeee;
+    border-radius: 5px;
+    padding: 20px;
+    background-color: #00165e;
+}
+
+
+.titulo_pagina_afiliado {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color: #eeeeee;
+    border-radius: 5px;
+    padding: 0px 50px 0px 50px;
+    background-color: #00165e;
+}
+
+.titulo_pagina_afiliado div{
+    display: flex;
+    align-items: center;
+}
+
+#affiliateNameDetail2 {
+    font-size: 30px;
+}
+
+.btn-editar i{
+    color: #eeeeee;
+    padding-right: 10px;
+}

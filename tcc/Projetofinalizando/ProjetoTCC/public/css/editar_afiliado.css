@@ -1,0 +1,125 @@
+body{
+    background-color: rgb(243, 243, 243);
+    margin: 0;
+    margin: 0;
+    display: flex;
+    height: 100vh;
+    font-family: Arial, sans-serif;
+}
+
+body{
+    background-color: rgb(243, 243, 243);
+    margin: 0;
+    margin: 0;
+    display: flex;
+    height: 100vh;
+    font-family: Arial, sans-serif;
+}
+
+.formularios {
+    display: flex;
+    justify-content: space-around;
+}
+
+.formulario_cadastro {
+    max-width: 100%; /* Para manter a largura consistente com os outros formulários */
+    background-color: #ffffff; /* Fundo claro como no formulário de pagamentos */
+    padding: 20px;
+    margin-top: 20px;
+    border-radius: 8px;
+    box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.1);
+
+}
+
+/* Container para os campos de entrada */
+.form_cadastro {
+    display: flex;
+    flex-wrap: wrap; /* Permite que os campos quebrem em múltiplas linhas */
+}
+
+/* Estilo para os rótulos dos campos */
+.form_cadastro label {
+    flex: 1 1 calc(15% - 10px); /* Cada rótulo ocupa um terço da largura */
+    margin-bottom: 8px;
+    color: #555;
+    margin-left: 20px;
+}
+
+/* Estilo para os campos de entrada */
+.form_cadastro input[type="text"],
+.form_cadastro input[type="email"],
+.form_cadastro input[type="tel"],
+.form_cadastro input[type="date"],
+.form_cadastro select {
+    flex: 1; /* Faz os campos ocuparem o espaço disponível */
+    padding: 10px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    margin-bottom: 15px;
+    font-size: 16px;
+    min-width: 500px; /* Largura mínima para os campos */
+}
+
+.form_cadastro input[type="checkbox"] {
+    margin-right: 10px;
+}
+
+/* Estilo para o botão de envio */
+.btn-submit {
+    width: 100%;
+    background-color: #4CAF50; /* Cor do fundo */
+    color: white; /* Cor do texto */
+    border: none; /* Remove a borda */
+    padding: 10px 15px; /* Espaçamento interno */
+    text-align: center; /* Centraliza o texto */
+    text-decoration: none; /* Remove sublinhado */
+    display: inline-block; /* Alinha os itens */
+    font-size: 16px; /* Tamanho da fonte */
+    cursor: pointer; /* Muda o cursor para indicar que é clicável */
+    border-radius: 5px; /* Arredonda os cantos */
+    margin-top: 20px;
+}
+
+.btn-submit:hover {
+    background-color: #45a049; /* Cor do fundo ao passar o mouse */
+}
+
+/* Estilos para pagamentos efetuados */
+h3 {
+    font-size: 16px;
+    margin: 15px;
+    color: #333;
+}
+
+.form_pagamentoEfetuados {
+    flex: 1;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    justify-items: center;
+    background-color: #f9f9f9;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    padding: 10px; /* Padding interno */
+}
+
+.form_pagamentoEfetuados label {
+    display: inline-block;
+    font-size: 14px;
+}
+
+.container_form {
+    flex: 1;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    justify-items: center;
+    background-color: #f9f9f9;
+    border-radius: 4px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    padding: 10px; /* Padding interno */
+}
+

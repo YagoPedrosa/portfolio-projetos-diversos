@@ -1,0 +1,13 @@
+/* Página de Menu Principal */
+
+body{
+    background-color: rgb(243, 243, 243);
+    margin: 0;
+    margin: 0;
+    display: flex;
+    justify-content: start;
+    align-items: center;
+    height: 100vh;
+    font-family: Arial, sans-serif;
+}
+

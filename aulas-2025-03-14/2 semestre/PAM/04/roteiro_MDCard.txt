@@ -1,0 +1,86 @@
+﻿21/08/2023 ferramentas de trabalho
+=====================================
+
+			Criação das Screens e Layout kivy e KivyMD
+	------------------------------------------------------------
+
+==========================================
+       instalação do Builder e cython 
+-------------------------------------------
+no console do windows digite:
+	pip install kivy kivymd
+	pip install builder cython
+
+==========================================
+Passo 1 — criar uma nova Screem 'Controle'  
+-------------------------------------------
+criar uma nova classe chamada controle
+	
+	class Controle(MDApp):
+              def build(self):
+              return Builder.loadfile(KV)
+
+	Controle().run()	
+
+===========================================	
+Passo 2 — fixar tamanho da tela 
+-------------------------------------------	
+-importar a biblioteca window:
+
+	from kivy.core.window import Window
+
+-chamar o atributo na class Controle(MDApp):
+
+	class Controle(MDApp):
+		 Window.size = (340, 640)
+
+===========================================
+Passo 3 — utilizar MDBoxLayout: 
+-------------------------------------------
+colocar as seguintes propriedades:
+
+	orientation: vertical
+	spacing: 10
+	padding:10
+
+===========================================
+Passo 4 — utilizar um MDCard:
+-------------------------------------------
+colocar dentro do MDBoxLayout um MDCard:
+
+	id:'caed1'
+	elevation: 0
+	md_bg_color: 0, 0.5, 0.8,0.4	
+	halign: 'center'
+	  
+================================================
+Passo 5 — utilizar o MDLabel
+------------------------------------------------
+colocar dentro do MDCar um MDLabel:
+
+	text: 'Dados do Paciente'
+        font_size: '12'
+        halign: 'center'
+	
+================================================
+
+=============================	
+obs:     documentação
+=============================
+https://kivymd.readthedocs.io/en/1.1.1/themes/material-app/
+-------------------------------------------------------------
+widgets de layout:
+============================
+from kivy.core.window import Window
+-------------------------------------------------------------
+conexão com mySQL
+==========================
+https://pymysql.readthedocs.io/en/latest/
+--------------------------------------------------------------
+
+
+
+
+
+
+						abraço ! 

@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Editar Afiliado</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+    <link rel="stylesheet" href="/css/editar_afiliado.css">
+    <link rel="stylesheet" href="/css/sidebar.css">
+    <link rel="stylesheet" href="/css/conteudo_pagina.css">
+
+</head>
+<body>
+    <div class="sidebar">
+
+        <div class="logo"><img src="/img/Logotipo IDC 01.png" alt=""></div>
+        <a href="/index.html" class="active"><i class="fas fa-home"></i>Início</a>
+
+        <!--Botão para cadastro de Afiliado-->
+
+        <a href="javascript:void(0);" id="cadastroAfiliadoLink" class="nav-link">
+            <i class="fas fa-user-plus"></i>Cadastro de Afiliados
+        </a>
+        <div id="cadastroOptions" class="hidden submenu">
+            <a href="/pages/cadastro_afiliado.html">Novo Afiliado</a>
+        </div>
+
+        <!--Botão para Pagina de Afiliado-->
+
+        <a href="javascript:void(0);" id="afiliadoLink" class="nav-link"><i class="fas fa-id-card"></i>Página do Afiliado</a>
+        <div id="afiliadoOptions" class="hidden submenu">
+            <a href="/pages/afiliados.html">Afiliados</a>
+            <a href="#">Históico de Pagamento</a>
+        </div>
+
+        <!--Botão para Entrega de Documentos-->
+
+        <a href="javascript:void(0);" id="documentosLink" class="nav-link"><i class="fas fa-file-upload"></i>Entrega de Documentos</a>
+        <div id="documentosOptions" class="hidden submenu">
+            <a href="#">Documentos Entegues</a>
+            <a href="#">Entrega novo Documento</a>
+        </div>
+
+        <!--Botão para Gerar Pagamento-->
+
+        <a href="javascript:void(0);" id="pagamentosLink" class="nav-link"><i class="fas fa-money-bill"></i>Gerar Pagamento</a>
+        <div id="pagamentosOptions" class="hidden submenu">
+            <a href="#">Pagamentos Recentes</a>
+            <a href="#">Realizar Pagamento</a>
+        </div>
+
+        <!--Botão para Configurações-->
+
+        <a href="#" id="configuracoesLink"><i class="fas fa-cogs" class="nav-link"></i>Configurações</a>
+        <div id="configuracoesOptions" class="hidden submenu">
+            <a href="#">Perfil</a>
+            <a href="#">Segurança</a>
+        </div>
+
+        
+        <div class="sair">
+            <a href="/pages/login.html" id="toogleSair"><i class="fas fa-door-open"></i>Sair da conta</a>
+        </div>
+    </div>
+
+    <div class="main-content">
+        <div class="titulo_pagina">
+            <h1>Editar Afiliado</h1>
+        </div>
+        <div class="formularios">
+            <div class="container">
+                <div class="formulario_cadastro">
+                    <form class="form_cadastro" id="editForm" onsubmit="updateAffiliate(event)">
+                        <label for="nomeCompleto">Nome Completo:</label>
+                        <input type="text" id="nomeCompleto" name="nomeCompleto" required>
+
+                        <label for="nomeMae">Nome da Mãe:</label>
+                        <input type="text" id="nomeMae" name="nomeMae" required>
+
+                        <label for="nacionalidade">Nacionalidade:</label>
+                        <select id="nacionalidade" name="nacionalidade" required>
+                            <option value="Brasileiro">Brasileiro</option>
+                        </select>
+
+                        <label for="estadoCivil">Estado Civil:</label>
+                        <select name="estadoCivil" id="estadoCivil" required>
+                            <option value="Solteiro">Solteiro(a)</option>
+                            <option value="Casado">Casado(a)</option>
+                            <option value="Viúvo">Viúvo(a)</option>
+                        </select>
+
+                        <label for="profissao">Profissão:</label>
+                        <input type="text" id="profissao" name="profissao" required>
+
+                        <label for="dataNascimento">Data de Nascimento:</label>
+                        <input type="date" id="dataNascimento" name="dataNascimento" required>
+
+                        <label for="cpf">CPF:</label>
+                        <input type="text" id="cpf" name="cpf" required>
+
+                        <label for="rg">RG:</label>
+                        <input type="text" id="rg" name="rg" required>
+
+                        <label for="endereco">Endereço:</label>
+                        <input type="text" id="endereco" name="endereco" required>
+
+                        <label for="numero">Número:</label>
+                        <input type="text" id="numero" name="numero" required>
+
+                        <label for="bairro">Bairro:</label>
+                        <input type="text" id="bairro" name="bairro" required>
+
+                        <label for="cidade">Cidade:</label>
+                        <input type="text" id="cidade" name="cidade" required>
+
+                        <label for="estado">Estado:</label>
+                        <input type="text" id="estado" name="estado" required>
+
+                        <label for="cep">CEP:</label>
+                        <input type="text" id="cep" name="cep" required>
+
+                        <label for="telefone">Telefone:</label>
+                        <input type="tel" id="telefone" name="telefone" required>
+
+                        <label for="email">E-mail:</label>
+                        <input type="email" id="email" name="email" required>
+
+                        <div class="container_form">
+                            <div>
+                                <h3>Pagamentos Efetuados</h3>
+                            </div>
+                            
+                            <div class="form_pagamentoEfetuados">
+                                <label>
+                                    <input type="checkbox" id="janeiro" name="meses" value="Janeiro"> Janeiro
+                                </label><br>
+                                <label>
+                                    <input type="checkbox" id="fevereiro" name="meses" value="Fevereiro"> Fevereiro
+                                </label><br>
+                                <label>
+                                    <input type="checkbox" id="marco" name="meses" value="Março"> Março
+                                </label><br>
+                                <label>
+                                    <input type="checkbox" id="abril" name="meses" value="Abril"> Abril
+                                </label><br>
+                                <label>
+                                    <input type="checkbox" id="maio" name="meses" value="Maio"> Maio
+                                </label><br>
+                                <label>
+                                    <input type="checkbox" id="junho" name="meses" value="Junho"> Junho
+                                </label><br>
+                                <label>
+                                    <input type="checkbox" id="julho" name="meses" value="Julho"> Julho
+                                </label><br>
+                                <label>
+                                    <input type="checkbox" id="agosto" name="meses" value="Agosto"> Agosto
+                                </label><br>
+                                <label>
+                                    <input type="checkbox" id="setembro" name="meses" value="Setembro"> Setembro
+                                </label><br>
+                                <label>
+                                    <input type="checkbox" id="outubro" name="meses" value="Outubro"> Outubro
+                                </label><br>
+                                <label>
+                                    <input type="checkbox" id="novembro" name="meses" value="Novembro"> Novembro
+                                </label><br>
+                                <label>
+                                    <input type="checkbox" id="dezembro" name="meses" value="Dezembro"> Dezembro
+                                </label><br>
+                            </div>
+                        </div>
+                        <button type="submit" class="btn-submit">Atualizar</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-app-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-database-compat.js"></script>
+    <script>
+        // Sua configuração do Firebase
+        const firebaseConfig = {
+            apiKey: "AIzaSyDXcCnFMh2RemCmSSsgEy97J7oRoZDABSA",
+            authDomain: "bdidc-dcb37.firebaseapp.com",
+            databaseURL: "https://bdidc-dcb37-default-rtdb.firebaseio.com",
+            projectId: "bdidc-dcb37",
+            storageBucket: "bdidc-dcb37.appspot.com",
+            messagingSenderId: "555871535713",
+            appId: "1:555871535713:web:3e2d5f8548c1e80e3c6020"
+        };
+
+        // Inicializar Firebase
+        firebase.initializeApp(firebaseConfig);
+    </script>
+    <script src="/js/editar_afiliado.js"></script>
+    <script src="/js/scrpit.js"></script>
+</body>
+</html>

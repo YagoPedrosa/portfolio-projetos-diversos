@@ -1,0 +1,71 @@
+/* Menu lateral */
+
+.sidebar {
+    width: 280px;
+    background-color: #00165e;
+    height: 100vh;
+}
+
+.sidebar .logo {
+    background-color: #f9f9f9;
+    margin: 40px 0px 40px 0px;
+}
+
+.sidebar img {
+    width: 80%;
+    padding: 10%;
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+
+.sidebar a {
+    font-weight: bold;
+    display: block;
+    color: white;
+    padding: 20px 10px 20px 10px;
+    text-decoration: none;
+    font-size: 15px;
+    transition: background-color 0.3s;
+    border-radius: 3px;
+    margin: 10px 10px 10px 10px;
+}
+
+.sidebar a i {
+    margin-right: 10px;
+}
+
+.sidebar a:hover {
+    font-weight: bold;
+    color: #ffffff;
+    background-color: #00aa2b;
+}
+
+.hidden {
+    display: none;
+}
+
+#cadastroOptions, #afiliadoOptions, #documentosOptions, #pagamentosOptions, #configuracoesOptions {
+    margin-left: 10px;
+}
+
+#cadastroOptions a, #afiliadoOptions a, #documentosOptions a, #pagamentosOptions a, #configuracoesOptions a {
+    font-size: 15px;
+    padding: 10px;
+    color: white;
+    text-decoration: none;
+    display: block;
+}
+
+#cadastroOptions a:hover, #afiliadoOptions a:hover, #documentosOptions a:hover, #pagamentosOptions a:hover, #configuracoesOptions a:hover {
+    background-color: #00aa2b;
+}
+
+.nav-link.active {
+    background-color: #ffd000; /* Cor de fundo desejada */
+    color: #00165e; /* Cor do texto quando ativo */
+}
+
+.sair {
+    align-items: center;
+    justify-content: end;
+}

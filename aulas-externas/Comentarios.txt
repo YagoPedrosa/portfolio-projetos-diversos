@@ -1,0 +1,4 @@
+Comentarios
+
+	<!---->
+	Ctrl + K C Cria automaticamente um texto no formato de comentario
